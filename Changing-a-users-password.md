@@ -1,5 +1,3 @@
-# Changing a users password
-
 In the following example we will change the password of the user `admin` to `test123`. Just follow the instructions below.
 
 Switch to your w0bm root directory.
